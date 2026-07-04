@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedLine - Estoque</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo-wrap">
+            <img class="logo-img" src="logo.png" alt="RedLine">
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sobre.html">Sobre Nos</a></li>
+            <li><a href="estoque.html" class="ativo">Motos Esportivas</a></li>
+            <li><a href="estoque.html">Motos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <div class="nav-busca">
+            <input type="text" placeholder="Pesquisar">
+            <span>🔍</span>
+        </div>
+    </nav>
+
+    <div class="pagina-header">
+        <h1>Estoque de <span>Motos</span></h1>
+        <p>Encontre a moto dos seus sonhos</p>
+    </div>
+
+    <div class="filtros-bar">
+        <input type="text" class="filtro-busca" placeholder="Buscar modelo...">
+        <select>
+            <option>TODAS AS MARCAS</option>
+            <option>Ducati</option>
+            <option>Honda</option>
+            <option>Yamaha</option>
+            <option>BMW</option>
+            <option>Kawasaki</option>
+            <option>Suzuki</option>
+        </select>
+        <select>
+            <option>TIPO</option>
+            <option>Esportiva</option>
+            <option>Naked</option>
+            <option>Touring</option>
+        </select>
+        <input type="number" class="filtro-preco" placeholder="Preco min">
+        <span class="filtro-separador">-</span>
+        <input type="number" class="filtro-preco" placeholder="Preco max">
+        <button class="btn-vermelho">Buscar</button>
+    </div>
+
+    <div class="resultado-info"><span>6</span> motos encontradas</div>
+
+    <div class="grid-estoque">
+
+        <a href="produto-1.html">
+            <div class="card-moto">
+                <img src="ducati_2.jpg" alt="Ducati Panigale V4 S">
+                <div class="card-info">
+                    <span class="card-tag tag-novo">Novo</span>
+                    <div class="card-marca">Ducati</div>
+                    <div class="card-nome">Panigale V4 S 2024</div>
+                    <div class="card-detalhe">214 CV · 1.103cc · 175 kg</div>
+                    <div class="card-preco">R$ 189.900,00</div>
+                </div>
+            </div>
+        </a>
+
+        <a href="produto-2.html">
+            <div class="card-moto">
+                <img src="honda_1.jpg" alt="Honda CBR 1000RR-R">
+                <div class="card-info">
+                    <span class="card-tag tag-destaque">Destaque</span>
+                    <div class="card-marca">Honda</div>
+                    <div class="card-nome">CBR 1000RR-R Fireblade SP</div>
+                    <div class="card-detalhe">217 CV · 999cc · 201 kg</div>
+                    <div class="card-preco">R$ 149.900,00</div>
+                </div>
+            </div>
+        </a>
+
+        <a href="produto-3.html">
+            <div class="card-moto">
+                <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=400&h=220&fit=crop" alt="Yamaha YZF-R1M">
+                <div class="card-info">
+                    <span class="card-tag tag-usado">Usado</span>
+                    <div class="card-marca">Yamaha</div>
+                    <div class="card-nome">YZF-R1M 2022</div>
+                    <div class="card-detalhe">200 CV · 998cc · 199 kg</div>
+                    <div class="card-preco">R$ 134.500,00</div>
+                </div>
+            </div>
+        </a>
+
+        <a href="produto-4.html">
+            <div class="card-moto">
+                <img src="bmw_4.jpg" alt="BMW S1000RR">
+                <div class="card-info">
+                    <span class="card-tag tag-novo">Novo</span>
+                    <div class="card-marca">BMW</div>
+                    <div class="card-nome">S 1000 RR M Sport 2024</div>
+                    <div class="card-detalhe">212 CV · 999cc · 197 kg</div>
+                    <div class="card-preco">R$ 179.900,00</div>
+                </div>
+            </div>
+        </a>
+
+        <a href="produto-5.html">
+            <div class="card-moto">
+                <img src="https://images.unsplash.com/photo-1449426468159-d96dbf08f19f?w=400&h=220&fit=crop" alt="Kawasaki ZX-10R">
+                <div class="card-info">
+                    <span class="card-tag tag-novo">Novo</span>
+                    <div class="card-marca">Kawasaki</div>
+                    <div class="card-nome">Ninja ZX-10R SE 2024</div>
+                    <div class="card-detalhe">210 CV · 998cc · 207 kg</div>
+                    <div class="card-preco">R$ 159.900,00</div>
+                </div>
+            </div>
+        </a>
+
+        <a href="produto-6.html">
+            <div class="card-moto">
+                <img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?w=400&h=220&fit=crop" alt="Suzuki GSX-R1000R">
+                <div class="card-info">
+                    <span class="card-tag tag-usado">Usado</span>
+                    <div class="card-marca">Suzuki</div>
+                    <div class="card-nome">GSX-R 1000R 2021</div>
+                    <div class="card-detalhe">202 CV · 999cc · 203 kg</div>
+                    <div class="card-preco">R$ 118.000,00</div>
+                </div>
+            </div>
+        </a>
+
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-marca">
+                <span class="logo-texto">RedLine</span>
+                <p>Especialistas em motos esportivas e superbikes. Paixao por velocidade, comprometimento com qualidade.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navegacao</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="estoque.html">Estoque</a></li>
+                    <li><a href="sobre.html">Sobre Nos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Conta</h4>
+                <ul>
+                    <li><a href="cadastro.html">Cadastrar</a></li>
+                    <li><a href="pedidos.html">Meus Pedidos</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <ul>
+                    <li><a href="#">(31) 9988-7766</a></li>
+                    <li><a href="#">redline@email.com.br</a></li>
+                    <li><a href="#">Belo Horizonte - MG</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            2024 RedLine Motos. Todos os direitos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>

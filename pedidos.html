@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedLine - Meus Pedidos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo-wrap">
+            <img class="logo-img" src="logo.png" alt="RedLine">
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sobre.html">Sobre Nos</a></li>
+            <li><a href="estoque.html">Motos Esportivas</a></li>
+            <li><a href="estoque.html">Motos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <div class="nav-busca">
+            <input type="text" placeholder="Pesquisar">
+            <span>🔍</span>
+        </div>
+    </nav>
+
+    <div class="pagina-header">
+        <h1>Meus <span>Pedidos</span></h1>
+        <p>Acompanhe suas reservas e negociacoes</p>
+    </div>
+
+    <div class="pedidos-container">
+
+        <div class="pedido-item">
+            <img class="pedido-img" src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?w=200&h=120&fit=crop" alt="Ducati Panigale V4 S">
+            <div>
+                <div class="pedido-nome">Ducati Panigale V4 S 2024</div>
+                <div class="pedido-detalhe">0 KM (Zero) · Vermelho Ducati · Garantia de Fabrica</div>
+                <span class="pedido-status status-reservado">Reservado</span>
+            </div>
+            <div class="pedido-acoes">
+                <div class="pedido-preco">R$ 189.900,00</div>
+                <div class="pedido-qtd-wrap">
+                    <label class="pedido-qtd-label">Qtd:</label>
+                    <input type="number" value="1" min="1" max="1">
+                </div>
+                <button class="btn-outline-pequeno">Cancelar</button>
+            </div>
+        </div>
+
+        <div class="pedido-item">
+            <img class="pedido-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=200&h=120&fit=crop" alt="BMW S1000RR">
+            <div>
+                <div class="pedido-nome">BMW S 1000 RR M Sport 2024</div>
+                <div class="pedido-detalhe">0 KM (Zero) · Branco/Azul/Vermelho · Pacote M</div>
+                <span class="pedido-status status-pendente">Aguardando Aprovacao</span>
+            </div>
+            <div class="pedido-acoes">
+                <div class="pedido-preco">R$ 179.900,00</div>
+                <div class="pedido-qtd-wrap">
+                    <label class="pedido-qtd-label">Qtd:</label>
+                    <input type="number" value="1" min="1" max="1">
+                </div>
+                <button class="btn-outline-pequeno">Cancelar</button>
+            </div>
+        </div>
+
+        <div class="pedido-item pedido-concluido">
+            <img class="pedido-img" src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=200&h=120&fit=crop" alt="Yamaha YZF-R1M">
+            <div>
+                <div class="pedido-nome">Yamaha YZF-R1M 2022</div>
+                <div class="pedido-detalhe">8.000 KM · Azul/Preto · Seminova</div>
+                <span class="pedido-status status-concluido">Concluido</span>
+            </div>
+            <div class="pedido-acoes">
+                <div class="pedido-preco">R$ 134.500,00</div>
+                <div class="pedido-qtd-wrap">
+                    <label class="pedido-qtd-label">Qtd:</label>
+                    <input type="number" value="1" min="1" max="1" disabled>
+                </div>
+                <button class="btn-vermelho-pequeno">Ver Detalhes</button>
+            </div>
+        </div>
+
+        <div class="pedidos-resumo">
+            <h3>Resumo</h3>
+            <div class="resumo-linha">
+                <span>Reservados (2 motos)</span>
+                <span>R$ 369.800,00</span>
+            </div>
+            <div class="resumo-linha">
+                <span>Documentacao estimada</span>
+                <span>R$ 1.800,00</span>
+            </div>
+            <div class="resumo-linha">
+                <span>Revisao de entrega</span>
+                <span>Gratis</span>
+            </div>
+            <div class="resumo-total">
+                <span>Total Estimado</span>
+                <span>R$ 371.600,00</span>
+            </div>
+            <button class="btn-vermelho-resumo">Confirmar Pedidos</button>
+            <a href="contato.html">
+                <button class="btn-outline-resumo">Falar com Consultor</button>
+            </a>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-marca">
+                <span class="logo-texto">RedLine</span>
+                <p>Especialistas em motos esportivas e superbikes. Paixao por velocidade, comprometimento com qualidade.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navegacao</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="estoque.html">Estoque</a></li>
+                    <li><a href="sobre.html">Sobre Nos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Conta</h4>
+                <ul>
+                    <li><a href="cadastro.html">Cadastrar</a></li>
+                    <li><a href="pedidos.html">Meus Pedidos</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <ul>
+                    <li><a href="#">(31) 9988-7766</a></li>
+                    <li><a href="#">redline@email.com.br</a></li>
+                    <li><a href="#">Belo Horizonte - MG</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            2024 RedLine Motos. Todos os direitos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>
